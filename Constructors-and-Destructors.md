@@ -37,6 +37,11 @@ public:
         cout << "Parameterized constructor called. Point at (" << x << ", " << y << ")" << endl;
     }
 
+   // Destructor
+    ~Point() {
+        cout << "Destructor called for Point at (" << x << ", " << y << ")" << endl;
+    }
+
     void display() {
         cout << "(" << x << ", " << y << ")" << endl;
     }
@@ -48,7 +53,7 @@ int main() {
 
     p1.display();
     p2.display();
-}
+} // destructors for p1 and p2 are called automatically here
 
  /*
     Sample Output:
@@ -56,5 +61,7 @@ int main() {
     Parameterized constructor called. Point at (3, 4)
     (0, 0)
     (3, 4)
+    Destructor called for Point at (3, 4)
+    Destructor called for Point at (0, 0)
     */
 ```
