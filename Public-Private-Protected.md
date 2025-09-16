@@ -106,6 +106,6 @@ int main() {
     return 0;
 }
 ```
-
-
-
+#**References**
+[CPP Reference – Access Specifiers](https://en.cppreference.com/w/cpp/language/access)  
+[GeeksforGeeks – Access Modifiers in C++](https://www.geeksforgeeks.org/access-modifiers-in-c/)  
