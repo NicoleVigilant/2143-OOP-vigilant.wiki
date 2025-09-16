@@ -1,7 +1,7 @@
 
 ---
 
-## **Constructors and Destructors**
+# **Constructors and Destructors**
 
 
 ## Definition
@@ -12,27 +12,49 @@ A constructor usually has the same name as the class and can also be used to set
 
 In C++, a destructor has the same name as that of the class, and it does not have a return type. ~ precedes the identifier to indicate destructor.
 
-## 💻 Example (C++)
+## Example: 
+
 ```cpp
 #include <iostream>
 using namespace std;
 
-class Person {
-public:
-    string name;
+class Point {
+private:
+    int x, y;
 
-    // Constructor
-    Person(string n) {
-        name = n;
-        cout << "Created: " << name << endl;
+public:
+    // Default constructor
+    Point() {
+        x = 0;
+        y = 0;
+        cout << "Default constructor called. Point at (" << x << ", " << y << ")" << endl;
     }
 
-    // Destructor
-    ~Person() {
-        cout << "Destroyed: " << name << endl;
+    // Parameterized constructor
+    Point(int a, int b) {
+        x = a;
+        y = b;
+        cout << "Parameterized constructor called. Point at (" << x << ", " << y << ")" << endl;
+    }
+
+    void display() {
+        cout << "(" << x << ", " << y << ")" << endl;
     }
 };
 
 int main() {
-    Person p1("Nicole");  // constructor runs
-} // destructor runs automatically here
+    Point p1;         // Calls default constructor
+    Point p2(3, 4);   // Calls parameterized constructor
+
+    p1.display();
+    p2.display();
+}
+
+ /*
+    Sample Output:
+    Default constructor called. Point at (0, 0)
+    Parameterized constructor called. Point at (3, 4)
+    (0, 0)
+    (3, 4)
+    */
+```
