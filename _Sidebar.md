@@ -7,6 +7,7 @@
 - [Constructors and Destructors](Constructors-and-Destructors)
 - [Encapsulation](Encapsulation)
 - [Inheritance](Inheritance)
+- [Polymorphism] (Polymorphism)
 
 ## Access Control
 - [Public, Private, Protected](Public-Private-Protected)
