@@ -7,9 +7,21 @@ The mechanism where a new class called a **subclass** or **derived class** is cr
 - Promotes **code reuse**.  
 - Supports **hierarchical classification**.  
 
+**Types of Inheritance:**
+1. Single inheritance
+2. Multilevel inheritance
+3. Multiple inheritance
+4. Hierarchical inheritance
+5. Hybrid inheritance
+
+**Example:** Dog inherits from animal class
+
+<img width="500" height="460" alt="image" src="https://github.com/user-attachments/assets/a25639c7-9655-46c5-8500-4c713e24e950" />
+
+
 ---
 
-## Example (C++)  
+## Coded Example (C++)  
 
 ```cpp
 #include <iostream>
