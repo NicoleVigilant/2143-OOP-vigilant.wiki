@@ -8,6 +8,11 @@
 - [Encapsulation](Encapsulation)
 - [Inheritance](Inheritance)
 - [Polymorphism](Polymorphism)
+- [Method Overloading](Method-Overloading)
+- [Multiple Inheritance](Multiple-Inheritance)
+- [Abstract Classes and Methods](Abstract-Classes-and-Methods)
+- [Interface](Interface)
+- [Virtual Function](Virtual-Function)
 
 ## Access Control
 - [Public, Private, Protected](Public-Private-Protected)
