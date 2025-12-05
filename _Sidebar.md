@@ -16,3 +16,9 @@
 
 ## Access Control
 - [Public, Private, Protected](Public-Private-Protected)
+- [Friends](Friends)
+
+## Object Relationships and Design Principles
+- [Composition vs Aggregation](Composition-vs-Aggregation)
+
+
