@@ -10,6 +10,9 @@ Polymorphism is achieved in two main ways:
 
 - Allows one interface to represent different underlying behaviors.  
 
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/5d79da98-2d8d-41bf-9110-f724926c73f8" />
+
+
 ---
 
 ## Example (C++) – Runtime Polymorphism  
