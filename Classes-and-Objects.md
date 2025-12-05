@@ -8,6 +8,9 @@ In Object-Oriented Programming, classes and objects are the foundation of everyt
 
 This idea of bundling data and behavior together is what makes OOP powerful. It allows us to model real world things (like a car, bank account, or student) directly in code, making programs easier to understand and maintain.
 
+<img width="748" height="559" alt="image" src="https://github.com/user-attachments/assets/2608c3a5-8916-429d-b3d2-7accc18f0bb2" />
+
+
 ##  Example (C++)
 ```cpp
 #include <iostream>
