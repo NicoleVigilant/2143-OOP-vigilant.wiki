@@ -9,6 +9,7 @@
 - [Inheritance](Inheritance)
 - [Polymorphism](Polymorphism)
 - [Method Overloading](Method-Overloading)
+- [Operator Overloading](Operator-Overloading)
 - [Multiple Inheritance](Multiple-Inheritance)
 - [Abstract Classes and Methods](Abstract-Classes-and-Methods)
 - [Interface](Interface)
